@@ -1,0 +1,10 @@
+--daftar commit--
+1d9186e (HEAD -> master) tugas2 day3
+83a94ee tugas day3
+7c00bfd latihan
+
+jumlah html=2
+jumlah css=0
+
+index.html
+index2.html
